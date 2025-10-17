@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/buttons_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp">
+
+        <Button
+            android:id="@+id/btn_ram_clean"
+            style="@style/ButtonStyle"
+            android:text="Boost RAM" />
+
+        <Button
+            android:id="@+id/btn_gaming_mode"
+            style="@style/ButtonStyle"
+            android:text="Gaming Mode" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/buttons_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/buttons_1"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btn_fps_counter"
+            style="@style/ButtonStyle"
+            android:text="FPS Overlay" />
+
+        <Button
+            android:id="@+id/btn_monitor_thermal"
+            style="@style/ButtonStyle"
+            android:text="Thermal Status" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_go_pro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/buttons_2"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:text="Go Pro" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/ram_card"
+        style="@style/InfoCard"
+        android:layout_below="@id/btn_go_pro"
+        android:layout_marginTop="24dp">
+
+        <TextView
+            android:id="@+id/ram_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RAM Info" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/thermal_card"
+        style="@style/InfoCard"
+        android:layout_below="@id/ram_card">
+
+        <TextView
+            android:id="@+id/thermal_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thermal Info" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.gms.ads.AdView
+        xmlns:ads="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/adView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        ads:adSize="BANNER"
+        ads:adUnitId="ca-app-pub-3940256099942544/6300978111">
+    </com.google.android.gms.ads.AdView>
+
+</RelativeLayout>
